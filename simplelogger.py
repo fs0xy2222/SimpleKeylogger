@@ -7,7 +7,7 @@ import sys
 import shutil
 import socket
 
-WEBHOOK_URL = "https://discord.com/api/webhooks/1579844029191819334/gHJHVucILHp6QLM3juGOdiK5puq_yg3yQU0lgc-gMVLg1HcPwl3ffPXtFFzyByUs9pqh"
+WEBHOOK_URL = "your_webhook_url"
 SEND_INTERVAL = 10
 MAX_TEXT_LENGTH = 500
 SESSION_ID = socket.gethostname()
